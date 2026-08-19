@@ -1,4 +1,10 @@
-# canopy
+# canopy (Python, superseded)
+
+> **Superseded by the Go rewrite** at `../canopy` (module
+> `github.com/luiul/canopy`), now the actively developed and installed
+> version: ~34x faster startup, ~3.4x less idle RSS, single static binary.
+> This Python/Textual version is kept here for reference only and is no
+> longer installed as the `canopy` command.
 
 [![CI](https://github.com/luiul/canopy/actions/workflows/ci.yml/badge.svg)](https://github.com/luiul/canopy/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
